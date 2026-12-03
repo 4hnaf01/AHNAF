@@ -1203,6 +1203,24 @@ html.modal-open { overflow: hidden; }   /* stops the page scrolling behind the p
 }
 .social-ig { --c-rgb: 214, 41, 118; --c2-rgb: 150, 47, 191; }   /* Instagram gradient accent */
 
+/* YouTube */
+.social-yt {
+  --c-rgb: 255, 0, 0;
+  --c2-rgb: 200, 0, 0;
+}
+
+/* Discord */
+.social-discord {
+  --c-rgb: 88, 101, 242;
+  --c2-rgb: 114, 137, 218;
+}
+
+/* Facebook */
+.social-fb {
+  --c-rgb: 24, 119, 242;
+  --c2-rgb: 0, 80, 200;
+}
+
 .social-card::before {                       /* light reflection, top-left */
   content: "";
   position: absolute;
