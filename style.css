@@ -1561,3 +1561,8 @@ button.btn-primary { border: 0; }
 .social-card.compact-card .social-btn {
   display: none;
 }
+
+.social-fb .social-logo svg {
+  width: 100%;
+  height: 100%;
+}
