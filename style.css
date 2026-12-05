@@ -1225,8 +1225,8 @@ html.modal-open { overflow: hidden; }   /* stops the page scrolling behind the p
 }
 
 /* Stronger glow over buttons, links and cards */
-.cursor-fx.is-hot .cursor-glow-main .cursor-glow-inner { transform: scale(1.22); opacity: 1; }
-.cursor-fx.is-hot .cursor-glow-core .cursor-glow-inner { transform: scale(1.6);  opacity: 1; }
+.cursor-fx.is-hot .cursor-glow-main .cursor-glow-inner { transform: scale(1.15); opacity: 1; }
+.cursor-fx.is-hot .cursor-glow-core .cursor-glow-inner { transform: scale(1.32);  opacity: 1; }
 
 /* Hidden on touchscreens and anything without a real mouse */
 @media not all and (hover: hover) and (pointer: fine) {
