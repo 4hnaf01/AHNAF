@@ -515,7 +515,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const chatLog     = document.getElementById("chatMessages");
 
   if (chatModalEl && chatFab && chatForm && chatInput && chatSend && chatLog) {
-    const AI_REPLY = "This AI is Under Development \u2014 Coming in Version 2.5\u20133.0";
+    const AI_REPLY = "This AI is Under Development \u2014 Coming Soon";
     const THINK_MS = 900;     // how long the three dots show before the reply starts typing
     const CHAR_MS  = 24;      // typing speed: milliseconds per character
 
